@@ -1,3 +1,15 @@
-## slider  
-
-custom slider 
+* [Home](Home)
+* [Adding library to project](Configuration)
+* [**1.4 (stable)**](Version-1.4)
+  * [Introduction](Version-1.4-Introduction)
+  * [Advanced](Version-1.4-Advanced)
+  * [Examples](Version-1.4-Examples)
+  * [Known Issues](Version-1.4-Known-Issues)
+* [**1.5 (testing)**](Version-1.5)
+  * [Introduction](Version-1.5-Introduction)
+  * [Advanced](Version-1.5-Advanced)
+  * [Examples](Version-1.5-Examples)
+* [**2.0 (unstable)**](Version-2.0)
+  * [Introduction](Version-2.0-Introduction)
+  * [Advanced](Version-2.0-Advanced)
+  * [Examples](Version-2.0-Examples)
